@@ -1,10 +1,10 @@
-# rattler-ndp handoff
+# NDP handoff
 
 **Starting point** — planning only. Target 0.1.0 is provisional until version and artifact history have been checked.
 
 ## First change
 
-Agree the ICMPv6 input boundary with [rattler-icmp](https://github.com/glebvmx/rattler-icmp). Begin with NS/NA validation and solicited-node multicast derivation. Include IPv6 source, destination, Hop Limit, fragmentation status and link identity in the input.
+Agree the ICMPv6 input boundary with [ICMP](https://github.com/glebvmx/icmp). Begin with NS/NA validation and solicited-node multicast derivation. Include IPv6 source, destination, Hop Limit, fragmentation status and link identity in the input.
 
 ## First acceptance test
 
