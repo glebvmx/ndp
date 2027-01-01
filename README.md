@@ -9,7 +9,7 @@
 
 Design only. No properties of this library have been proved yet. Full compiler correctness remains open.
 
-[Русский](README.ru.md) · [Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md)
+[Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md)
 
 IPv6 neighbor resolution for a static Qedran router. A deterministic state machine will turn validated messages, link changes and timer events into actions for the port owner.
 
